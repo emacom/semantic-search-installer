@@ -16,8 +16,8 @@ Measured with 90,000 products: 1.3 GB RAM at rest, up to 2.3 GB more while vecto
 ## Install
 
 ```bash
-git clone https://github.com/emacom/search-installer.git
-cd search-installer
+git clone https://github.com/emacom/semantic-search-installer.git
+cd semantic-search-installer
 ./install.sh
 ```
 
