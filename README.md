@@ -47,10 +47,10 @@ HTTPS_BIND=443
 
 ## Behind your own nginx
 
-Leave `DOMAIN` empty. The stack listens on `127.0.0.1:8081` (`HTTP_BIND`). Add to the server block of your site:
+Leave `DOMAIN` empty. The stack listens on `127.0.0.1:8081` (`HTTP_BIND`); if another app uses that port or `127.0.0.1:8443` (`HTTPS_BIND`), set free ports in `.env`. Add to the server block of your site:
 
 ```nginx
-location ~ ^/(panel|api)(/|$) {
+location ~ ^/(panel|api|widget\.js)(/|$) {
     proxy_pass http://127.0.0.1:8081;
     proxy_set_header Host $host;
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
